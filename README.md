@@ -49,5 +49,5 @@ python train.py
 ```
 (This will output a best_model.zip file containing the optimized tensor weights).
 
-Develope by Yash Raj Bhatnagar | Amity University Mumbai
+Develope by Yash Raj Bhatnagar
 
